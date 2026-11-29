@@ -1,14 +1,16 @@
 {
   "name": "dsh-filepath-drop",
-  "version": "1.2.0",
-  "description": "将 DSH 自带的「拖入文件即上传附件」替换为「在会话输入框光标处插入该文件的本地路径文本」，文件不上传、只引用。",
+  "version": "2.0.0",
+  "description": "将 DSH 的「拖入/粘贴文件即上传附件」替换为「在光标处插入路径文本」。粘贴位图保存到插件目录；三个开关默认全开，可在设置面板配置。",
   "keywords": [
     "dsh",
     "dsh-plugin",
     "deepseek-harness",
     "attachment",
     "drag-drop",
-    "file-path"
+    "file-path",
+    "settings",
+    "clipboard"
   ],
   "license": "MIT",
   "type": "module",
@@ -32,7 +34,10 @@
     "client": {
       "platform": "web",
       "immediately": true,
-      "inject": []
+      "inject": [
+        "slots",
+        "locale"
+      ]
     }
   },
   "scripts": {
