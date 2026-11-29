@@ -8,8 +8,6 @@
 
 ![MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![version](https://img.shields.io/badge/version-2.2.1-green.svg)
 
-****
-
 ## 支持的系统
 
 | 系统 | 支持情况 | 说明 |
@@ -44,6 +42,8 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 - DSH 程序本身并不要求管理员权限（manifest 是 `asInvoker`），普通权限启动完全可行。
 
 > 注意：**粘贴截图**走剪贴板而非拖放，不受 UIPI 限制，即使 DSH 提权也能工作。
+
+****
 
 ## 快速开始
 
