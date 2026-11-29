@@ -1,6 +1,6 @@
 {
   "name": "dsh-filepath-drop",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "将 DSH 的「拖入/粘贴文件即上传附件」替换为「在光标处插入路径文本」。粘贴位图保存到插件目录；三个开关默认全开，可在设置面板配置。",
   "keywords": [
     "dsh",
