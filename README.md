@@ -2,7 +2,7 @@
 
 > 用「插入路径文本」替换掉 DSH 的「拖入/粘贴即上传文件」。
 
-一个 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) 插件：开启后，会**接管并替换 DSH 自带的文件/图片插入操作**——原本「拖入文件 = 作为附件上传」「粘贴截图 = 上传图片附件」，启用后统一变成「在当前会话输入框的**光标位置**插入该文件的**本地路径文本**」。文件本身不上传、不嵌入，只被引用。
+一个 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) 插件：开启后，会**接管并替换 DSH 自带的文件/图片插入操作** —— 用统一的「在当前会话输入框的**光标位置**插入该文件的**本地路径文本**」替换掉 DSH 原本的「拖入文件 = 作为附件上传」「粘贴截图 = 上传图片附件」逻辑。文件本身不上传、不嵌入，只被引用。
 
 ![Social Preview](./social-preview.png)
 
