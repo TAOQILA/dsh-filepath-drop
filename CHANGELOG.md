@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.2
+
+- 优化：把 drop 里替换 `dataTransfer` 的三层嵌套兜底收拢为一个 `replaceTransfer` helper；`readSettings` 以 `DEFAULT_SETTINGS` 为基准；合并 `insertFiles` 中重复的图片分支判断。
+- 清理：移除未使用的 `exports.__internals`；源码头部注释不再写死版本号（版本号只保留在 package.json / README 徽标 / CHANGELOG 与各自代码常量中）。
+
 ## 2.2.1
 
 - 修复：粘贴图片不出现路径的问题。根因是 `dsh-files-native` 也在 document 捕获阶段拦截 paste 并调用 `stopImmediatePropagation()`，抢先吞掉事件；本插件改为在 window 捕获阶段监听 paste，抢先接管。
