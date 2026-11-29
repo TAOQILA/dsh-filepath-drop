@@ -42,9 +42,9 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 - DSH 程序本身并不要求管理员权限（manifest 是 `asInvoker`），普通权限启动完全可行。
 
 > 注意：**粘贴截图**走剪贴板而非拖放，不受 UIPI 限制，即使 DSH 提权也能工作。
-
+  
 ****
-
+  
 ## 快速开始
 
 ### 最简单的方式：
@@ -59,7 +59,7 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 
 ```
 审查 Github 开源插件 https://github.com/TAOQILA/dsh-filepath-drop 的安全性。
-若其安全可靠，帮我安装并启用；若其安全性存疑，先告知我原因并询问我是否仍要安装。
+若其安全可靠：帮我安装并启用；若其安全性存疑：先告知我原因并询问我是否仍要安装。
 ```
 
 安装完成后重启 DSH 即可生效。
@@ -118,9 +118,9 @@ npm install dsh-filepath-drop
 - 过期判断依据文件的**最后修改时间**（mtime），按上表时长计算；清理只会在成功插入路径后顺便执行，不会因修改设置或启动 DSH 单独触发。
 - 仅清理 `output/pasted-images/` 目录中的文件，不影响其它任何位置；「永不过期」时完全不删除。
 - 选择较短时限（如 1天、12小时）前请确认不再需要对应的截图路径引用。
-
+  
 ****
-
+  
 ## 开发与排查
 
 ### 故障排查
@@ -151,9 +151,9 @@ npm install dsh-filepath-drop
 - 需 DSH 桌面版（Electron）提供 `settings.section` 插槽、`ctx.webServer.register` 与 preload 的 `__DSH_HOST_PATHS__`；若宿主缺少其中某项，对应功能会安全降级（例如仍可用 `file.path` 回退，设置面板注册失败不影响主功能）。不支持纯网页版 DSH。
 - 输入框为 Lexical 编辑器（`[data-composer-input]`）或传统 textarea 均可插入。
 - 系统支持见本文开头「支持的系统」一节。
-
+  
 ****
-
+  
 ## 免责声明
 
 本软件按「原样」提供，不提供任何明示或暗示担保。它依赖 DSH 的内部实现（插槽、preload 接口、DOM 结构），DSH 升级可能导致功能变化。使用风险自负，详见 [MIT License](./LICENSE)。
