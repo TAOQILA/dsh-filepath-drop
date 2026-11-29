@@ -65,7 +65,7 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 若您希望更新插件：
 
 ```
-查看开源插件仓库 github.com/TAOQILA/dsh-filepath-drop 以确定本地 DSH 安装的 dsh-filepath-drop 插件版本为最新。
+查看开源插件仓库 github.com/TAOQILA/dsh-filepath-drop 以确定本地 DSH 安装的 dsh-filepath-drop 插件版本是否为最新。
 若本地并非最新版本：帮我更新该插件至最新版本；若本地为最新版本：无需下一步操作。
 ```
 
