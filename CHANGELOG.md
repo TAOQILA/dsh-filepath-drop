@@ -3,6 +3,7 @@
 ## 2.2.2
 
 - 优化：把 drop 里替换 `dataTransfer` 的三层嵌套兜底收拢为一个 `replaceTransfer` helper；`readSettings` 以 `DEFAULT_SETTINGS` 为基准；合并 `insertFiles` 中重复的图片分支判断。
+- 修复：排除格式去重表与过期时长表改用无原型对象取值，避免 `.toString` 之类的扩展名、或非法的 expiry 值命中原型链而误判。
 - 清理：移除未使用的 `exports.__internals`；源码头部注释不再写死版本号（版本号只保留在 package.json / README 徽标 / CHANGELOG 与各自代码常量中）。
 
 ## 2.2.1
