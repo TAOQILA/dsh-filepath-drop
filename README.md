@@ -132,22 +132,6 @@ npm install dsh-filepath-drop
 - **已有图片附件没被删除**：图片移除按钮的 aria-label/结构依赖 DSH 内部实现，若 DSH 更新导致结构变化，清理可能失效——欢迎反馈具体版本。
 - **设置面板不显示**：确认宿主支持 `settings.section` 插槽；旧版 DSH 可能没有该插槽。
 
-## 开发
-
-```bash
-npm run check     # node --check lib/client.js && lib/index.js
-```
-
-版本号统一维护在 `package.json`、`lib/client.js` 的 `VERSION`、`lib/index.js` 的 `VERSION`、README 徽标与 `CHANGELOG.md`。
-
-## 发布前检查清单
-
-- [ ] `package.json` 版本号与 client/host 内 `VERSION` 一致
-- [ ] README 徽标版本一致
-- [ ] CHANGELOG 记录新版本
-- [ ] `npm run check` 通过
-- [ ] 实测：拖文件、拖图片、粘贴截图、三个开关、打开文件夹按钮
-
 ## 免责声明
 
 本软件按「原样」提供，不提供任何明示或暗示担保。它依赖 DSH 的内部实现（插槽、preload 接口、DOM 结构），DSH 升级可能导致功能变化。使用风险自负，详见 [MIT License](./LICENSE)。
