@@ -1,4 +1,4 @@
-# dsh-filepath-drop
+# dsh-filepath-drop (DSH 附件引用)
 
 > 用「插入路径文本」替换掉 DSH 的「拖入/粘贴即上传文件」。
 
@@ -12,11 +12,11 @@
 
 | 系统 | 支持情况 | 说明 |
 | --- | --- | --- |
-| Windows 10 / 11 | ✅ 已开发并实测 | 唯一经过完整验证的平台；拖放需 DSH 以普通权限运行（见下方 UIPI 说明） |
-| macOS | ⚠️ 未实测 | 代码包含兼容分支，但不保证可用；如遇问题请反馈 |
+| Windows 10 / 11 | ✅ 已开发并实测 | 唯一经过完整验证的平台 |
 | Linux | ⚠️ 未实测 | 代码包含兼容分支，但不保证可用；如遇问题请反馈 |
+| macOS | ⚠️ 未实测 | 代码包含兼容分支，但不保证可用；如遇问题请反馈 |
 
-**结论：本插件面向 Windows 开发并在 Windows 上验证；macOS / Linux 仅做了代码层兼容，未经测试。** 插件依赖 DSH 桌面版（Electron）提供的内部接口，不支持纯网页版 DSH。
+**结论：本插件面向 Windows 开发并在 Windows 上验证；Linux / macOS 仅做了代码兼容，未经测试。** 插件依赖 DSH 桌面版（Electron）提供的内部接口，不支持纯网页版 DSH。
 
 ## 功能
 
@@ -45,13 +45,17 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 
 ## 快速开始
 
-最简单的方式：把下面这句话发给您的 DSH 助手，它会自动完成安装：
+### 最简单的方式：
 
-> 请帮我安装这个插件：https://github.com/TAOQILA/dsh-filepath-drop
+将下面这句话发送至您的 DSH 会话，它会自动完成安装：
 
-安装完成后重启 DSH 即可生效。若想手动安装，可按下方步骤操作。
+```
+安装该插件并启用：https://github.com/TAOQILA/dsh-filepath-drop
+```
 
-### 方式一：作为本地插件安装（开发 / 自用）
+安装完成后重启 DSH 即可生效。若希望手动安装，可按其他方式操作。
+
+### 方式二：作为本地插件安装（开发 / 自用）
 
 1. 把本仓库克隆到本地，记下目录绝对路径。
 2. 在 `~/.dsh/profiles/desktop/package.json` 中：
@@ -59,18 +63,20 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
    - `dsh.profile.bundles` 数组增加：`"dsh-filepath-drop"`
 3. 重启 DSH。
 
-### 方式二：发布到 npm 后安装
+### 方式三：发布到 npm 后安装
 
 ```bash
 # 在 DSH profile 目录下
 npm install dsh-filepath-drop
 ```
 
-然后按方式一的第 2 步把插件名加入 `dsh.profile.bundles`，重启 DSH。
+然后，按方式一的第 2 步把插件名加入 `dsh.profile.bundles`，重启 DSH。
 
 > 若通过 DSH 的插件管理器安装，通常会自动写入 bundle，无需手动改 `package.json`。
 
 ## 使用
+
+### 基础
 
 1. 确认插件已启用（DSH「设置 → 插件」中 `dsh-filepath-drop` 为开启状态）。
 2. （仅 Windows 拖放需要）确认 DSH 不是以管理员身份运行，见上方“重要前提”。
