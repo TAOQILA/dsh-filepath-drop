@@ -25,7 +25,8 @@
     "cordis.patch.yml",
     "README.md",
     "LICENSE",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "social-preview.png"
   ],
   "dsh": {
     "bundle": {

@@ -1,4 +1,5 @@
 node_modules/
+output/
 .dsh-uploads/
 *.log
 .DS_Store
