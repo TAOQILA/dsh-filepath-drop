@@ -12,8 +12,8 @@
 
 | 系统 | 支持情况 | 说明 |
 | --- | --- | --- |
-| Windows 10 / 11 | ✅ 已开发并实测 | 唯一经过完整验证的平台 |
 | Linux | ⚠️ 未实测 | 代码包含兼容分支，但不保证可用；如遇问题请反馈 |
+| Windows 10 / 11 | ✅ 已开发并实测 | 唯一经过完整验证的平台 |
 | macOS | ⚠️ 未实测 | 代码包含兼容分支，但不保证可用；如遇问题请反馈 |
 
 **结论：本插件面向 Windows 开发并在 Windows 上验证；Linux / macOS 仅做了代码兼容，未经测试。** 插件依赖 DSH 桌面版（Electron）提供的内部接口，不支持纯网页版 DSH。
@@ -50,7 +50,7 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 将下面这句话发送至您的 DSH 会话，它会自动完成安装：
 
 ```
-安装该插件并启用：https://github.com/TAOQILA/dsh-filepath-drop
+安装该Github开源插件并启用：https://github.com/TAOQILA/dsh-filepath-drop
 ```
 
 安装完成后重启 DSH 即可生效。若希望手动安装，可按其他方式操作。
