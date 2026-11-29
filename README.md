@@ -1,4 +1,4 @@
-# dsh-filepath-drop (DSH 附件引用)
+# dsh-filepath-drop (附件引用)
 
 > 用「插入路径文本」替换掉 DSH 的「拖入/粘贴即上传文件」。
 
@@ -7,6 +7,8 @@
 ![Social Preview](./social-preview.png)
 
 ![MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![version](https://img.shields.io/badge/version-2.2.1-green.svg)
+
+****
 
 ## 支持的系统
 
@@ -117,6 +119,8 @@ npm install dsh-filepath-drop
 - 仅清理 `output/pasted-images/` 目录中的文件，不影响其它任何位置；「永不过期」时完全不删除。
 - 选择较短时限（如 1天、12小时）前请确认不再需要对应的截图路径引用。
 
+****
+
 ## 开发与排查
 
 ### 故障排查
@@ -147,6 +151,8 @@ npm install dsh-filepath-drop
 - 需 DSH 桌面版（Electron）提供 `settings.section` 插槽、`ctx.webServer.register` 与 preload 的 `__DSH_HOST_PATHS__`；若宿主缺少其中某项，对应功能会安全降级（例如仍可用 `file.path` 回退，设置面板注册失败不影响主功能）。不支持纯网页版 DSH。
 - 输入框为 Lexical 编辑器（`[data-composer-input]`）或传统 textarea 均可插入。
 - 系统支持见本文开头「支持的系统」一节。
+
+****
 
 ## 免责声明
 
