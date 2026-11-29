@@ -47,16 +47,16 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 
 ### 方式一：快速开始
 
-将下面这句话发送至您的 DSH 会话，它会自动完成安装并启用：
+将下面这句话发送至您的 DSH 新会话，它会自动完成安装并启用：
 
 ```
-安装 Github 开源插件 https://github.com/TAOQILA/dsh-filepath-drop 并启用。
+安装开源插件 github.com/TAOQILA/dsh-filepath-drop 并启用。
 ```
 
 若您担心该插件的安全性，可以尝试：
 
 ```
-审查 Github 开源插件 https://github.com/TAOQILA/dsh-filepath-drop 的安全性。
+审查开源插件 github.com/TAOQILA/dsh-filepath-drop 的安全性。
 若其安全可靠：帮我安装并启用；若其安全性存疑：先告知我原因并询问我是否仍要安装。
 ```
 
@@ -65,7 +65,7 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 若您希望更新插件：
 
 ```
-查看 Github 开源插件仓库 https://github.com/TAOQILA/dsh-filepath-drop 以确定本地 DSH 安装的版本为最新。
+查看开源插件仓库 github.com/TAOQILA/dsh-filepath-drop 以确定本地 DSH 安装的 dsh-filepath-drop 插件版本为最新。
 若本地并非最新版本：帮我更新该插件至最新版本；若本地为最新版本：无需下一步操作。
 ```
 
