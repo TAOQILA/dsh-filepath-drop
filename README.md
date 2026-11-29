@@ -50,16 +50,18 @@ Windows 的 **UIPI（用户界面特权隔离）**：当 DSH 以管理员身份�
 将下面这句话发送至您的 DSH 会话，它会自动完成安装并启用：
 
 ```
-安装该Github开源插件 https://github.com/TAOQILA/dsh-filepath-drop 并启用。
+安装 Github 开源插件 https://github.com/TAOQILA/dsh-filepath-drop 并启用。
 ```
 
 若您担心该插件的安全性，可以尝试：
 
 ```
-审查Github开源插件 https://github.com/TAOQILA/dsh-filepath-drop 的安全性。若其安全可靠，帮我安装并启用。若其安全性存疑，先告知我原因并询问我是否仍要安装。
+审查 Github 开源插件 https://github.com/TAOQILA/dsh-filepath-drop 的安全性。
+若其安全可靠，帮我安装并启用。若其安全性存疑，先告知我原因并询问我是否仍要安装。
 ```
 
-安装完成后重启 DSH 即可生效。若希望手动安装，可按其他方式操作。
+安装完成后重启 DSH 即可生效。
+若希望手动安装，可按其他方式操作。
 
 ### 方式二：作为本地插件安装（开发 / 自用）
 
