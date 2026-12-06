@@ -6,7 +6,7 @@
 
 ![Social Preview](./social-preview.png)
 
-![MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![version](https://img.shields.io/badge/version-2.3.0-green.svg)
+![MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![version](https://img.shields.io/badge/version-2.3.1-green.svg)
 
 ## 支持的系统
 
