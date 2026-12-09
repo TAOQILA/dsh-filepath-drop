@@ -1,6 +1,6 @@
 {
   "name": "dsh-filepath-drop",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "description": "更改 拖入文件/粘贴图片 时的行为为「在会话光标处插入本地路径文本」，而不是原本的「上传附件」。DeepSeek Harness 插件。",
   "keywords": [
     "dsh",
@@ -12,7 +12,7 @@
     "settings",
     "clipboard"
   ],
-  "license": "MIT",
+  "license": "BSD-3-Clause",
   "type": "module",
   "main": "lib/index.js",
   "exports": {

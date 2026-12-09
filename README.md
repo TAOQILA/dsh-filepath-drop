@@ -6,7 +6,7 @@
 
 ![Social Preview](./social-preview.png)
 
-![MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![version](https://img.shields.io/badge/version-2.3.1-green.svg)
+![BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg) ![version](https://img.shields.io/badge/version-2.3.2-green.svg)
 
 ## 支持的系统
 
@@ -174,8 +174,8 @@ npm install dsh-filepath-drop
 
 ## 免责声明
 
-本软件按「原样」提供，不提供任何明示或暗示担保。它依赖 DSH 的内部实现（插槽、preload 接口、DOM 结构），DSH 升级可能导致功能变化。使用风险自负，详见 [MIT License](./LICENSE)。
+本软件按「原样」提供，不提供任何明示或暗示担保。它依赖 DSH 的内部实现（插槽、preload 接口、DOM 结构），DSH 升级可能导致功能变化。使用风险自负，详见 [BSD 3-Clause License](./LICENSE)。
 
 ## License
 
-[MIT](./LICENSE) © TAOQILA
+[BSD 3-Clause](./LICENSE) © TAOQILA
