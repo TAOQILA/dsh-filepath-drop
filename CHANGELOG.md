@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.3
+
+- 变更：开启「插入说明文本」时插入的说明句改为英文，并在方括号内侧、路径两侧各留一个空格——拖入的文件为 `[The user inserted a file here. Path: 路径 ]`，粘贴的位图（含粘贴的图片文件）为 `[The user pasted a bitmap here, saved as an image file. Path: 路径 ]`。关闭该设置时行为不变（仍是裸路径 + 外侧空格）。
+- 变更：设置面板里该选项的示例文案同步改为英文。
+
 ## 2.3.2
 
 - 变更：开源许可证由 MIT 改为 BSD 3-Clause（LICENSE 全文、package.json `license` 字段、README 徽标与两处引用同步更新）。功能与代码行为不变。
